@@ -1,0 +1,66 @@
+[2025-02-19 12:33:01.522]  INFO Starting App v1.0.0 on b1a3f98af47c with PID 187 (/home/app/console/rocketmq-console.jar started by app in /home/app/console)
+[2025-02-19 12:33:01.526]  INFO No active profile set, falling back to default profiles: default
+[2025-02-19 12:33:03.218]  INFO Tomcat initialized with port(s): 8080 (http)
+[2025-02-19 12:33:03.233]  INFO Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+[2025-02-19 12:33:03.235]  INFO Starting service [Tomcat]
+[2025-02-19 12:33:03.235]  INFO Starting Servlet engine: [Apache Tomcat/9.0.29]
+[2025-02-19 12:33:03.292]  INFO Initializing Spring embedded WebApplicationContext
+[2025-02-19 12:33:03.293]  INFO Root WebApplicationContext: initialization completed in 1697 ms
+[2025-02-19 12:33:03.988]  INFO configure file is ./store/users.properties
+[2025-02-19 12:33:04.011]  INFO Try to start service thread:FileWatchService started:false lastThread:null
+[2025-02-19 12:33:04.015]  INFO Succeed to start FileWatcherService
+[2025-02-19 12:33:04.016]  INFO FileWatchService service started
+[2025-02-19 12:33:04.762]  INFO Initializing ExecutorService 'applicationTaskExecutor'
+[2025-02-19 12:33:05.006]  INFO Adding welcome page: class path resource [static/index.html]
+[2025-02-19 12:33:05.408]  INFO Initializing ExecutorService 'taskScheduler'
+[2025-02-19 12:33:05.436]  INFO Exposing 2 endpoint(s) beneath base path '/actuator'
+[2025-02-19 12:33:05.553]  INFO Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+[2025-02-19 12:33:05.614]  INFO Tomcat started on port(s): 8080 (http) with context path ''
+[2025-02-19 12:33:05.621]  INFO Started App in 4.549 seconds (JVM running for 4.996)
+[2025-02-19 12:33:30.129]  INFO Try to start service thread:PullMessageService started:false lastThread:null
+[2025-02-19 12:33:30.130]  INFO Try to start service thread:RebalanceService started:false lastThread:null
+[2025-02-19 12:33:30.133]  INFO create MQAdmin instance ClientConfig [namesrvAddr=rocketmq:9876, clientIP=172.18.0.3, instanceName=1739939610009, clientCallbackExecutorThreads=32, pollNameServerInterval=30000, heartbeatBrokerInterval=30000, persistConsumerOffsetInterval=5000, pullTimeDelayMillsWhenException=1000, unitMode=false, unitName=null, vipChannelEnabled=true, useTLS=false, language=JAVA, namespace=null] success.
+[2025-02-19 12:33:30.252]  INFO start time: 4.655 μs
+[2025-02-19 12:33:30.255]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:33:30.257]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:34:30.011]  INFO start time: 535.0 ns
+[2025-02-19 12:34:30.014]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:34:30.015]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:35:30.004]  INFO start time: 709.0 ns
+[2025-02-19 12:35:30.006]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:35:30.008]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:36:30.009]  INFO start time: 801.0 ns
+[2025-02-19 12:36:30.013]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:36:30.014]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:37:30.007]  INFO start time: 938.0 ns
+[2025-02-19 12:37:30.011]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:37:30.012]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:38:30.009]  INFO start time: 462.0 ns
+[2025-02-19 12:38:30.012]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:38:30.012]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:39:30.005]  INFO start time: 567.0 ns
+[2025-02-19 12:39:30.007]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:39:30.008]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:40:30.008]  INFO start time: 421.0 ns
+[2025-02-19 12:40:30.011]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:40:30.011]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:41:30.006]  INFO start time: 428.0 ns
+[2025-02-19 12:41:30.012]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:41:30.013]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:42:30.005]  INFO start time: 428.0 ns
+[2025-02-19 12:42:30.010]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:42:30.011]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
+[2025-02-19 12:43:30.005]  INFO start time: 1.080 μs
+[2025-02-19 12:43:30.010]  WARN Exception caught: mqAdminExt get broker stats data TOPIC_PUT_NUMS failed
+[2025-02-19 12:43:30.013]  WARN Response [CODE: 1  DESC: The stats <TOPIC_PUT_NUMS> <DefaultCluster_REPLY_TOPIC> not exist
+For more information, please visit the url, http://rocketmq.apache.org/docs/faq/] 
